@@ -2,7 +2,7 @@
 
 # **Automatic Pixel-Art Shader**
 
-This is a prototype program that automatically shades and highlights pixel art as shown in the images below.
+This is a prototype program that automatically shades and highlights pixel art according to the light position given by the user as shown in the images below.
 ![image](https://github.com/MariamFahmy/pixel-art-shader/assets/51763380/91994ea7-90f6-4226-8a97-7459824ada02)
 ![image](https://github.com/MariamFahmy/pixel-art-shader/assets/51763380/3b41f884-633e-411c-b6e8-8054c8c742a5)
 ![Screenshot 2024-05-16 185626](https://github.com/MariamFahmy/pixel-art-shader/assets/51763380/ca0f2a3b-c694-467b-aca2-113312b30316)
