@@ -13,7 +13,7 @@ This is a prototype program that automatically shades and highlights pixel art a
 
 
 
-The program finds a shading distribution depending on the position of the light source. This part of the algorithm is taken from the paper  "Automatic Sprite Shading".
+The program finds a shading distribution depending on the position of the light source. This part of the algorithm is taken from the paper  "Automatic Sprite Shading" at https://www.researchgate.net/publication/228351534_Automatic_Sprite_Shading.
 
 Then, using this shading distribution, I devised and implemented a simple way to map the shading distribution value of the pixel to an actual shade or highlight using the Hue, Saturation, Intensity color model and then added code to pixelate the sprite to give it a pixel-art appearance.
 
